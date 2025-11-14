@@ -1,0 +1,26 @@
+.board {
+    display: flex;
+    flex-direction: column;
+    border: 2px solid black;
+    width: 400px;
+    height: 430px;
+    margin: 0 auto;
+}
+
+.row {
+    display: flex;
+}
+
+.cell {
+    width: 20px;
+    height: 20px;
+    border: 1px solid #ddd;
+}
+
+.snake {
+    background-color: green;
+}
+
+.food {
+    background-color: red;
+}
